@@ -1,0 +1,277 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-08-25T13:30:26.171Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1968875800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Hooks.setUp()"
+            }
+          }
+        ],
+        "line": 3,
+        "name": "Successful registration with valid details",
+        "description": "",
+        "id": "registration-form-functionality;successful-registration-with-valid-details",
+        "after": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: invalid session id\nBuild info: version: \u00274.31.0\u0027, revision: \u00271ef9f18787*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002717.0.8.1\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [adfee8cb850147cf1410631bb514eca8, screenshot {}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\\Users\\irfan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54449}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54449/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: adfee8cb850147cf1410631bb514eca8\r\n\tat java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:622)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:334)\r\n\tat Hooks.Hooks.tearDown(Hooks.java:26)\r\n",
+              "duration": 15946100,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.Hooks.tearDown(io.cucumber.java.Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 4605290500,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "the user is on the Practice Registration Form page",
+            "match": {
+              "location": "StepDefinitions.Registration.user_on_registration_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome\u003d139.0.7258.139)\nBuild info: version: \u00274.31.0\u0027, revision: \u00271ef9f18787*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002717.0.8.1\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [adfee8cb850147cf1410631bb514eca8, findElement {using\u003did, value\u003dname}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: C:\\Users\\irfan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54449}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54449/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: adfee8cb850147cf1410631bb514eca8\r\n\tat java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)\r\n\tat pages.RegistrationPage.enterName(RegistrationPage.java:33)\r\n\tat StepDefinitions.Registration.user_enters_name(Registration.java:21)\r\n\tat ✽.the user enters name \"Sufian\"(file:///C:/Users/irfan/eclipse-workspace/bdd/src/test/resources/Features/Registration.feature:5)\r\n",
+              "duration": 30652900,
+              "status": "failed"
+            },
+            "line": 5,
+            "name": "the user enters name \"Sufian\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Sufian\"",
+                  "offset": 21
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_enters_name(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 4983300,
+              "status": "skipped"
+            },
+            "line": 6,
+            "name": "the user enters email \"shaik@gmail.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"shaik@gmail.com\"",
+                  "offset": 22
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_enters_email(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 996400,
+              "status": "skipped"
+            },
+            "line": 7,
+            "name": "the user selects gender \"Male\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Male\"",
+                  "offset": 24
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_selects_gender(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 8,
+            "name": "the user enters mobile number \"1234567890\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"1234567890\"",
+                  "offset": 30
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_enters_mobile(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "the user enters date of birth \"28-03-2002\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"28-03-2002\"",
+                  "offset": 30
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_enters_dob(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 11959300,
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "the user enters subjects \"java selenium, python, software testing\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"java selenium, python, software testing\"",
+                  "offset": 25
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_enters_subjects(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1992700,
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "the user selects hobby \"Reading\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Reading\"",
+                  "offset": 23
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_selects_hobby(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 12,
+            "name": "the user uploads a picture \"D:/vs code/New folder/20031.jpg\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"D:/vs code/New folder/20031.jpg\"",
+                  "offset": 27
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_uploads_picture(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 13,
+            "name": "the user enters address \"Kurnool, Andhra Pradesh\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Kurnool, Andhra Pradesh\"",
+                  "offset": 24
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_enters_address(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 14,
+            "name": "the user selects state \"NCR\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"NCR\"",
+                  "offset": 23
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_selects_state(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1993200,
+              "status": "skipped"
+            },
+            "line": 15,
+            "name": "the user selects city \"Agra\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Agra\"",
+                  "offset": 22
+                }
+              ],
+              "location": "StepDefinitions.Registration.user_selects_city(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 996200,
+              "status": "skipped"
+            },
+            "line": 16,
+            "name": "the user clicks on the login button",
+            "match": {
+              "location": "StepDefinitions.Registration.user_clicks_login()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 996900,
+              "status": "skipped"
+            },
+            "line": 17,
+            "name": "the registration should be submitted successfully",
+            "match": {
+              "location": "StepDefinitions.Registration.registration_submitted()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Registration Form functionality",
+    "description": "",
+    "id": "registration-form-functionality",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/Features/Registration.feature",
+    "tags": []
+  }
+]
